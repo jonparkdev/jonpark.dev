@@ -1,0 +1,1 @@
+As my right of passage in my previous role, I took down production. To set the scene, our game tools team was running on ECS. We were
